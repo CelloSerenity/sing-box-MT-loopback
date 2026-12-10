@@ -5,10 +5,8 @@
   "inbounds": [
     {
       "type": "tun",
-      "address": ["172.18.0.1/30"],
-      "auto_route": true,
-      "loopback_address": ["10.7.0.1"],
-      "route_address": ["10.7.0.1/32"]
+      "address": ["10.7.0.2/30"],
+      "loopback_address": ["10.7.0.1"]
     }
   ]
 }
